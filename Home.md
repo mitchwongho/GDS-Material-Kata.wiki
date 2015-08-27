@@ -4,7 +4,7 @@ This series is divided in to Katas and Kumites: _katas_ are exercises to build u
 
 ## Katas
 
-1. Kata00 - Dependencies
+1. [Kata00](https://github.com/mitchwongho/GDS-Material-Kata/wiki/Kata00---Dependencies) - Dependencies
 2. Kata01 - Theming: Colour and Typography
 3. Kata02 - ToolBar
 4. Kata03 - RecyclerView, Cards and Ripples

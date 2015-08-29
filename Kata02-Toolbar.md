@@ -7,7 +7,7 @@ While not a design element, Toolbar is a new widget that was introduced in Andro
 # Goal
 
 The goal of this kata is to create a header Toolbar (akin to the ActionBar) and a footer Toolbar with menu options inflated from the activity.
-[[Source reference](https://github.com/mitchwongho/GDS-Material-Kata/tree/kata-03)]
+[[Source reference](https://github.com/mitchwongho/GDS-Material-Kata/tree/kata-02)]
 
 # Exercise
 

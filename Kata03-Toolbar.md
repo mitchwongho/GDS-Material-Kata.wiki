@@ -66,3 +66,19 @@ Let's define the menu items we'll add to the footer Toolbar by creating `res/men
             android:orderInCategory="100"
             app:showAsAction="always"/>
     </menu>
+
+To conclude, let's update `MainActivity` to set `R.id.header_toolbar` as the ActionBar and inflate `menu_footer` into the footer toolbar.
+
+    ...
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        // Define Header Toolbar
+        final Toolbar headerToolbar = (Toolbar)findViewById(R.id.header_toolbar);
+        setSupportActionBar(headerToolbar);
+
+        final Toolbar footerToolbar = (Toolbar)findViewById(R.id.footer_toolbar);
+        footerToolbar.inflateMenu(R.menu.menu_footer);
+    }
+    ...

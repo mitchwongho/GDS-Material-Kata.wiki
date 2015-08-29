@@ -7,7 +7,7 @@ Material design elements are only introduced natively to Android Lollipop 🍭(5
 The goal of this kata is to apply the necessary support libraries that provide Material design features.
 [[Source reference](https://github.com/mitchwongho/GDS-Material-Kata/tree/kata-00)]
 
-# Instructions
+# Exercise
 
 Add the following gradle dependencies to your _app/build.gradle_:
 

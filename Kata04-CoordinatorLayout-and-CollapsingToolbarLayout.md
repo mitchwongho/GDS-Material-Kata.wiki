@@ -9,6 +9,9 @@
 `CollapsingToolbarLayout` is a wrapper for a `Toolbar` to be used as a direct child of an `AppBarLayout` to provide a multitude of features, for example *Collapsing title*, and *Parallax scrolling children*.
 [Reference](https://developer.android.com/reference/android/support/design/widget/CollapsingToolbarLayout.html)
 
+`Palette` is a helper class to extract prominent colours from an image.
+[Reference](https://developer.android.com/reference/android/support/v7/graphics/Palette.html)
+
 # Goal
 
 The goal of this kata is to apply a `CoordinatorLayout`, `AppBarLayout` and `CollapsingToolbarLayout`.

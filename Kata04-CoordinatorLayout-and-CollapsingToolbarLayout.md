@@ -14,7 +14,7 @@
 
 # Goal
 
-The goal of this kata is to apply a `CoordinatorLayout`, `AppBarLayout` and `CollapsingToolbarLayout`.
+The goal of this kata is to add a `CoordinatorLayout`, `AppBarLayout` and `CollapsingToolbarLayout` to apply the material design, in the form of a parallax collapsing toolbar.  You'll also create a palette colour from the `AppBar` image to apply to the header and footer toolbars.
 [[Source reference](https://github.com/mitchwongho/GDS-Material-Kata/tree/kata-04)]
 
 # Exercise

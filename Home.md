@@ -9,7 +9,7 @@ This series is divided in to Katas and Kumites: _katas_ are exercises to build u
 3. [Kata02](https://github.com/mitchwongho/GDS-Material-Kata/wiki/Kata02-Toolbar) - ToolBar
 4. [Kata03](https://github.com/mitchwongho/GDS-Material-Kata/wiki/Kata03-RecyclerView-and-Cards) - RecyclerView and Cards
 5. [Kata04](https://github.com/mitchwongho/GDS-Material-Kata/wiki/Kata04-CoordinatorLayout,-CollapsingToolbarLayout-and-Palette) - CoordinatorLayout, CollapsingToolbar and Palette
-6. Kata05 - NavigationDrawer
+6. [Kata05](https://github.com/mitchwongho/GDS-Material-Kata/wiki/Kata05-NavigationDrawer) - NavigationDrawer
 7. Kata06 - Floating Action Button (FAB) and SnackBar
 
 ## Kumites

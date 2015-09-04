@@ -7,7 +7,7 @@ Snackbars provide lightweight feedback about an operation. They show a brief mes
 # Goal
 
 The goal of this kata is to apply a FAB that interacts with a Snackbar.
-[[Source reference]()]
+[[Source reference](https://github.com/mitchwongho/GDS-Material-Kata/tree/kata-06)]
 
 # Exercise
 

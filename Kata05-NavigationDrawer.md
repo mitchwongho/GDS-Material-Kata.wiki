@@ -65,7 +65,7 @@ Apply `android.support.v4.widget.DrawerLayout` as the parent `ViewGroup` in `res
         </RelativeLayout>
     </android.support.v4.widget.DrawerLayout>
 
-To conclude, apply the menu icon `ic_menu_24dp` to the header `Toolbar` and apply implement `Toolbar.setNavigationOnClickListener()` and `NavigationDrawer.setNavigationItemSelectedListener()` to handle menu-click and menuitem-click events:
+To conclude, [download](https://www.google.com/design/icons/#ic_menu) and apply the menu icon `ic_menu_24dp` to the header `Toolbar` and apply implement `Toolbar.setNavigationOnClickListener()` and `NavigationDrawer.setNavigationItemSelectedListener()` to handle menu-click and menuitem-click events:
 
     protected void onCreate(Bundle savedInstanceState) {
         // Define Header Toolbar

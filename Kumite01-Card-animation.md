@@ -1,6 +1,6 @@
 # Introduction
 
-WiP
+Animations in material design gives users feedback on their
 [Reference](https://developer.android.com/training/material/animations.html#ViewState)
 
 # Goal

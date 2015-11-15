@@ -28,8 +28,7 @@ Begin by adding an `android.support.design.widget.CoordinatorLayout` around `Rec
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:layout_alignParentTop="true"
-        android:layout_marginBottom="?attr/actionBarSize"
-        android:layout_marginTop="?attr/actionBarSize">
+        android:layout_marginBottom="?attr/actionBarSize">
         <!-- RecyclerView -->
         ...
     </android.support.design.widget.CoordinatorLayout>
